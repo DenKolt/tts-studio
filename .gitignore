@@ -1,0 +1,39 @@
+# Models & media
+*.pt
+*.jit
+*.onnx
+*.onnx.json
+*.wav
+*.mp3
+*.m4b
+*.ogg
+*.flac
+*.aac
+*.opus
+*.epub
+*.fb2
+*.zip
+*.apk
+*.exe
+
+# User data & runtime state
+models/
+output/
+recordings/
+settings.json
+dictionary.json
+bookmarks.json
+state.json
+last_book.txt
+download_report.json
+server.log
+
+# Build artifacts
+__pycache__/
+*.pyc
+build/
+dist/
+.gradle/
+.kotlin/
+local.properties
+*.iml
